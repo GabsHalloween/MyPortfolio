@@ -1,0 +1,41 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(72, 63, 90);
+}
+
+main {
+    background-color: rgb(210, 213, 213);
+    padding-left: 20%;
+    padding-right: 20%;
+    border-radius: 8px;
+    justify-content: space-evenly;
+}
+.loginText {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-left: 35%;
+}
+.emailElements {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    border-radius: 10px;
+}
+.emailElements input {
+    margin-top: 5px;
+    margin-bottom: 30px;
+    border-radius: 3px;
+    border-width: 1px;
+    border: none;
+    width: 100%;
+}
+.EmailBox {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: small;
+    column-gap: 10%;
+}
+.submitLogin {
+    background-color: #f0b54d;
+}
